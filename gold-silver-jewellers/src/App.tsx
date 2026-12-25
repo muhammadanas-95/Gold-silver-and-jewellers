@@ -106,8 +106,8 @@ function MainApp() {
             <Route path="/login" element={<Login />} />
 
             {/* --- bSecure Redirection Routes --- */}
-            {/* <Route path="/order-success" element={<OrderSuccess />} />
-            <Route path="/order-failed" element={<OrderFailed />} /> */}
+            <Route path="/order-success" element={<OrderSuccess />} />
+            <Route path="/order-failed" element={<OrderFailed />} />
 
             {/* Admin Protected Routes */}
             <Route path="/admin" element={<ProtectedRoute><AdminDashboard /></ProtectedRoute>}>
